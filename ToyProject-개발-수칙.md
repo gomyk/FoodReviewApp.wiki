@@ -20,6 +20,10 @@
 
 Issue를 등록할 때, 형식에 맞춰 작성합니다. Wiki 참조 ( 새로운 기능, 버그 수정 )
 
+새로운 기능 템플릿 : https://github.com/gomyk/ToyProjectApp/wiki/Develop-Issue-Template
+
+버그 수정 템플릿 : https://github.com/gomyk/ToyProjectApp/wiki/Bug-Fix-Issue-Template
+
 * issue를 등록한 후 이에 맞는 Label과 Milestone을 Issue에 부여합니다.
 
 Label은 추후에 상의 후 정의 (Document, Develop, Bug, Review please, hard, easy ... )
